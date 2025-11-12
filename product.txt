@@ -1,0 +1,5 @@
+noshabe,25000
+hype,60000
+life,50000
+shir,23000
+mast,30000
